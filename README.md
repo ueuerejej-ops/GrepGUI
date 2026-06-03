@@ -24,5 +24,5 @@
 ## 📦 Run
 
 ```bash
-cargo runGUI
+cargo run
 
